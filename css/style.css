@@ -1,0 +1,53 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+    color: var(--bs-primary);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .5rem;
+}
+
+.feature{
+  margin-bottom: 135px;
+}
+
+.feature::after{
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: calc(100% - 45px);
+  top: 135px;
+  left: 0;
+  background: var(--bs-dark);
+  z-index: -1;
+}
+
+.feature .feature-item{
+  background: linear-gradient(var(--bs-light) 50%, var(--bs-dark));
+}
+
+.team-item img{
+  transform: scale(1.2);
+}
+
+
+.team-item .team-overlay{
+  position: absolute;
+  top: calc(100% - 100px);
+  bottom: 100px;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(34, 36, 41, .9);
+  transition: .5s;
+  opacity: 0;
+}
+
+.team-item:hover .team-overlay{
+  top: 0;
+  opacity: 1;
+}
